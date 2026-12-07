@@ -1,0 +1,14 @@
+[Unit]
+Description=Clash Verge Wi-Fi auto-switch guard (keep saved Wi-Fi profiles from auto-switching while TUN/system proxy is on)
+Documentation=file://%h/.local/share/clash-wifi-guard/README.md
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 %h/.local/share/clash-wifi-guard/clash_wifi_guard.py run
+Restart=on-failure
+RestartSec=3
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local test artifacts
+.test-state/
+*.log
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
